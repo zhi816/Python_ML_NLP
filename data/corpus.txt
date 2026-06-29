@@ -1,0 +1,6 @@
+我正在學習 Python，為自然語言處理打好基礎。
+Python 可以協助我們整理大量文字資料。
+
+NLP 是 Natural Language Processing 的縮寫。
+資料清理必須保留規則與原始資料。
+使用 pathlib 可以安全處理中文路徑。
